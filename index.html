@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSTACK - Complete DevOps & CloudOps Toolkit</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+</head>
+<body>
+    <!-- Floating Glassmorphism Navbar -->
+    <nav class="floating-navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">
+                    <img src="favicon.png" alt="DSTACK Logo" class="nav-favicon">
+                </div>
+                <div class="nav-title">
+                    <h1>DSTACK</h1>
+                    <p class="nav-tagline">Your Complete DevOps & CloudOps Toolkit</p>
+                </div>
+            </div>
+            <div class="nav-stats">
+                <div class="stat-bubble">
+                    <span class="stat-number">36</span>
+                    <span class="stat-label">Tools</span>
+                </div>
+                <div class="stat-bubble">
+                    <span class="stat-number">6</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-gradient">Complete DevOps Toolkit</span>
+                    </h1>
+                    <p class="hero-subtitle">Browse 36 essential DevOps tools sorted by category. Each card includes tool details. Click "Learn More" for comprehensive information.</p>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-orb orb-1"></div>
+                    <div class="floating-orb orb-2"></div>
+                    <div class="floating-orb orb-3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">DevOps Tool Categories</h2>
+                <p class="section-subtitle">Select a category to filter tools or view all</p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="category-tabs" id="category-tabs">
+                <div class="category-tab all-categories active" data-category="all">
+                    <div class="tab-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <span class="tab-text">All Tools</span>
+                    <div class="tab-badge">36</div>
+                </div>
+                <div class="category-tab" data-category="cloud">
+                    <div class="tab-icon">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <span class="tab-text">Cloud Providers</span>
+                    <div class="tab-badge">6</div>
+                </div>
+                <div class="category-tab" data-category="container">
+                    <div class="tab-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <span class="tab-text">Containerization</span>
+                    <div class="tab-badge">6</div>
+                </div>
+                <div class="category-tab" data-category="ci-cd">
+                    <div class="tab-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <span class="tab-text">CI/CD Tools</span>
+                    <div class="tab-badge">6</div>
+                </div>
+                <div class="category-tab" data-category="iac">
+                    <div class="tab-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <span class="tab-text">Infrastructure as Code</span>
+                    <div class="tab-badge">6</div>
+                </div>
+                <div class="category-tab" data-category="monitoring">
+                    <div class="tab-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <span class="tab-text">Monitoring & Logging</span>
+                    <div class="tab-badge">6</div>
+                </div>
+                <div class="category-tab" data-category="config">
+                    <div class="tab-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <span class="tab-text">Configuration Management</span>
+                    <div class="tab-badge">6</div>
+                </div>
+            </div>
+            
+            <!-- All Categories View -->
+            <div class="category-content active" id="all">
+                <div class="category-info">
+                    <h3>All DevOps Tools</h3>
+                    <p>Browse through all 36 essential tools used in modern DevOps workflows. Tools are grouped by category for easy navigation.</p>
+                </div>
+                <div class="tools-grid" id="all-tools">
+                    <!-- All tools will be populated by JavaScript in ascending order -->
+                </div>
+            </div>
+            
+            <!-- Cloud Providers Category -->
+            <div class="category-content" id="cloud">
+                <div class="category-info">
+                    <h3>Cloud Providers</h3>
+                    <p>Platforms providing cloud computing services including IaaS, PaaS, and SaaS solutions.</p>
+                </div>
+                <div class="tools-grid" id="cloud-tools">
+                    <!-- Cloud tools will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Containerization Category -->
+            <div class="category-content" id="container">
+                <div class="category-info">
+                    <h3>Containerization</h3>
+                    <p>Tools for creating, deploying, and managing containerized applications.</p>
+                </div>
+                <div class="tools-grid" id="container-tools">
+                    <!-- Container tools will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- CI/CD Tools Category -->
+            <div class="category-content" id="ci-cd">
+                <div class="category-info">
+                    <h3>CI/CD Tools</h3>
+                    <p>Continuous Integration and Continuous Deployment/Delivery automation tools.</p>
+                </div>
+                <div class="tools-grid" id="ci-cd-tools">
+                    <!-- CI/CD tools will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Infrastructure as Code Category -->
+            <div class="category-content" id="iac">
+                <div class="category-info">
+                    <h3>Infrastructure as Code</h3>
+                    <p>Tools for managing and provisioning infrastructure through code instead of manual processes.</p>
+                </div>
+                <div class="tools-grid" id="iac-tools">
+                    <!-- IaC tools will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Monitoring & Logging Category -->
+            <div class="category-content" id="monitoring">
+                <div class="category-info">
+                    <h3>Monitoring & Logging</h3>
+                    <p>Solutions for observability, monitoring, logging, and alerting in distributed systems.</p>
+                </div>
+                <div class="tools-grid" id="monitoring-tools">
+                    <!-- Monitoring tools will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <!-- Configuration Management Category -->
+            <div class="category-content" id="config">
+                <div class="category-info">
+                    <h3>Configuration Management</h3>
+                    <p>Tools for automating configuration and management of infrastructure and applications.</p>
+                </div>
+                <div class="tools-grid" id="config-tools">
+                    <!-- Config tools will be populated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tool Details Modal -->
+    <div class="tool-details" id="tool-details">
+        <div class="details-content">
+            <button class="close-btn" id="close-btn">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="details-header">
+                <div class="details-logo-container">
+                    <img id="details-logo" src="" alt="Tool Logo" class="details-logo">
+                    <div class="logo-glow"></div>
+                </div>
+                <div class="details-title-container">
+                    <h2 id="details-title">Tool Name</h2>
+                    <div class="details-meta">
+                        <span id="details-category" class="details-category">Category</span>
+                        <span class="details-popularity">
+                            <i class="fas fa-star"></i>
+                            <span id="details-rating">4.5</span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="details-body" id="details-body">
+                <!-- Details will be populated by JavaScript -->
+            </div>
+            <div class="details-footer">
+                <a href="#" class="details-link" id="details-official-link" target="_blank">
+                    <i class="fas fa-external-link-alt"></i>
+                    Visit Official Website
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="developer-card">
+                    <div class="developer-avatar">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="developer-info">
+                        <h2 class="developer-name">Jeyamurugan Nadar</h2>
+                        <h3 class="developer-title">DevOps | CloudOps | Linux Administrator</h3>
+                        <p class="developer-bio">Aspiring DevOps engineer with expertise in designing, implementing, and maintaining scalable cloud infrastructure. Passionate about automation, containerization, and building resilient systems.</p>
+                        
+                        <div class="developer-contact">
+                            <a href="mailto:murugannadar077@gmail.com" class="contact-link">
+                                <i class="fas fa-envelope"></i>
+                                <span>murugannadar077@gmail.com</span>
+                            </a>
+                            <div class="social-links">
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="social-link">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 DSTACK. All rights reserved.</p>
+                <p>Made with <i class="fas fa-heart"></i> for the DevOps community</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
